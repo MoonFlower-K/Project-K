@@ -1,0 +1,6 @@
+{
+  "name": "Last-Minute Life Saver",
+  "description": "An emergency full-stack productivity dashboard that helps users beat deadlines using Gemini-assisted tactical subtask planning, Google Calendar syncing, and a dedicated survival Panic Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
