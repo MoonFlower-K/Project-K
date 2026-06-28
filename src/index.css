@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-app-bg: var(--app-bg);
+  --color-app-surface: var(--app-surface);
+  --color-app-card: var(--app-card);
+  --color-app-primary: var(--app-primary);
+  --color-app-secondary: var(--app-secondary);
+  --color-app-accent: var(--app-accent);
+  --color-app-text: var(--app-text);
+  --color-app-text-secondary: var(--app-text-secondary);
+  --color-app-border: var(--app-border);
+  --color-app-success: var(--app-success);
+  --color-app-warning: var(--app-warning);
+  --color-app-error: var(--app-error);
+}
+
+:root {
+  /* Theme 1 - Elegant Warm Sage (Cream, Sand, Spanish Sage, Charcoal) */
+  --app-bg: #FAF7F2;
+  --app-surface: #F2ECE1;
+  --app-card: #FFFFFF;
+  --app-primary: #556B5F;
+  --app-secondary: #7A9084;
+  --app-accent: #E5EDE9;
+  --app-text: #2B332F;
+  --app-text-secondary: #6A7570;
+  --app-border: #E8E1D5;
+  --app-success: #4D7A5D;
+  --app-warning: #CE9C6B;
+  --app-error: #B55245;
+}
+
+/* Theme 2 - Panic Mode - Volcanic Earthy Clay */
+.panic-mode {
+  --app-bg: #FAF3EE;
+  --app-surface: #EFE2D6;
+  --app-card: #FFFFFF;
+  --app-primary: #B2533E;
+  --app-secondary: #D4A286;
+  --app-accent: #F9EBE1;
+  --app-text: #3D2D27;
+  --app-text-secondary: #7F6B61;
+  --app-border: #E6D4C5;
+  --app-success: #4D7A5D;
+  --app-warning: #D4A373;
+  --app-error: #B55245;
+}
+
+/* Elegant iOS & Apple Floating Elements and Glassmorphism */
+.apple-button-primary {
+  background: var(--app-primary);
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 9999px;
+  box-shadow: 0 4px 14px -3px rgba(85, 107, 95, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.15);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.apple-button-primary:hover {
+  transform: translateY(-1.5px) scale(1.02);
+  box-shadow: 0 8px 20px -3px rgba(85, 107, 95, 0.45);
+}
+.apple-button-primary:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+.apple-button-secondary {
+  background: var(--app-card);
+  color: var(--app-text);
+  border: 1px solid var(--app-border);
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.apple-button-secondary:hover {
+  transform: translateY(-1.5px) scale(1.02);
+  background: var(--app-surface);
+  border-color: var(--app-text-secondary);
+}
+.apple-button-secondary:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+.apple-button-danger {
+  background: var(--app-error);
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 9999px;
+  box-shadow: 0 4px 14px -3px rgba(181, 82, 69, 0.35);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.apple-button-danger:hover {
+  transform: translateY(-1.5px) scale(1.02);
+  box-shadow: 0 8px 20px -3px rgba(181, 82, 69, 0.45);
+}
+.apple-button-danger:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+/* Apple Soft Bento Cards */
+.apple-card {
+  background: var(--app-card);
+  border: 1px solid var(--app-border);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px -6px rgba(0, 0, 0, 0.04), 0 1px 3px -1px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.apple-card:hover {
+  box-shadow: 0 10px 25px -8px rgba(0, 0, 0, 0.06);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--app-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--app-secondary);
+}
